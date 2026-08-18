@@ -1,0 +1,15 @@
+{
+  "name": "tired-notes-rest-api",
+  "version": "1.0.0",
+  "private": true,
+  "main": "service.js",
+  "scripts": {
+    "start": "node service.js",
+    "init-db": "node init_notes_db.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.2.1",
+    "sqlite3": "^6.0.1"
+  }
+}
